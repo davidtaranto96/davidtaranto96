@@ -23,7 +23,7 @@ Most of this code is private because it runs real businesses. You can see live w
 ## Skills
 
 - **AI and agents:** Claude API, MCP connectors, multi-agent workflows with human approval, Claude Code, GitHub Copilot, n8n
-- **Languages:** Python, TypeScript, JavaScript, PowerShell, SQL
+- **Languages:** TypeScript, JavaScript, PowerShell, SQL, Python (working knowledge)
 - **Web and data:** Next.js, React, Node.js, Prisma, PostgreSQL, Cloudflare Workers and D1
 - **DevOps:** Docker, GitHub Actions, Railway, Cloudflare
 - **Identity and Microsoft:** Entra ID, Microsoft Graph, Conditional Access, SSO, SCIM, PIM, Intune, Active Directory, ServiceNow
